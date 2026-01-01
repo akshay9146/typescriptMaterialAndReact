@@ -17,7 +17,7 @@ function Home() {
     useEffect(()=>{
         getUserData().then((dt)=>setUsers(dt.data))
     },[])
-    const handleAdd=()=>{
+    const handleAddd=()=>{
         setform({name:'',email:''});
         setOpen(true);
         seteditUSer(null)
@@ -52,7 +52,7 @@ function Home() {
     <AppBar position='static'>
         <Toolbar>
             <Typography variant='h5'>MIUI CRUD</Typography>
-            <Button color='warning' startIcon={<LoupeSharpIcon/>} onClick={handleAdd}>ADD User</Button>
+            <Button color='warning' startIcon={<LoupeSharpIcon/>} onClick={handleAddd}>ADD User</Button>
         </Toolbar>
     </AppBar>
     <Container sx={{mt:4}}>
